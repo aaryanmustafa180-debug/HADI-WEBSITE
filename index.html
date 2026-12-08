@@ -98,13 +98,13 @@ section h2 {
     font-size: 28px;
 }
 
-.services, .portfolio, .pricing {
+.services, .portfolio, .pricing, .reviews {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 20px;
 }
 
-.service, .project, .price-card {
+.service, .project, .price-card, .review-card {
     background: #111d31;
     padding: 25px;
     border: 1px solid #173e70;
@@ -112,12 +112,12 @@ section h2 {
     text-align: center;
 }
 
-.service h3, .project h3, .price-card h3 {
+.service h3, .project h3, .price-card h3, .review-card h3 {
     color: #168cff;
     margin-bottom: 12px;
 }
 
-.service p, .project p, .price-card p {
+.service p, .project p, .price-card p, .review-card p {
     color: #ccc;
 }
 
@@ -142,6 +142,16 @@ section h2 {
     width: 100%;
     border-radius: 10px;
     margin-top: 12px;
+}
+
+.review-card {
+    border-color: #087cff;
+}
+
+.review-card .review-status {
+    color: #168cff;
+    font-size: 14px;
+    margin-top: 10px;
 }
 
 .contact {
@@ -200,6 +210,7 @@ footer {
         <a href="#about">About</a>
         <a href="#why">Why Us</a>
         <a href="#portfolio">Portfolio</a>
+        <a href="#reviews">Reviews</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
@@ -314,6 +325,26 @@ footer {
         <div class="project">
             <h3>🖌️ Graphic Designs</h3>
             <p>Creative graphics and digital artwork.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+
+    <div class="reviews">
+
+        <div class="review-card">
+            <h3>⭐ Customer Feedback</h3>
+            <p>Customer reviews will appear here after receiving genuine feedback.</p>
+            <p class="review-status">Your feedback matters!</p>
+        </div>
+
+        <div class="review-card">
+            <h3>💬 Share Your Experience</h3>
+            <p>Worked with HADI TECHNOLOGIES? Send us your feedback by email.</p>
+            <a href="mailto:aaryanmustafa180@gmail.com?subject=Customer%20Feedback" class="service-btn">Send Feedback</a>
         </div>
 
     </div>
