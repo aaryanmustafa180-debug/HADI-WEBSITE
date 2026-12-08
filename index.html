@@ -22,8 +22,8 @@ nav a:hover{color:#168cff}
 .hero{text-align:center;padding:90px 20px;background:linear-gradient(135deg,#07152c,#102d55)}
 .hero h2{font-size:38px;color:#168cff;margin-bottom:15px}
 .hero p{color:#ddd;font-size:17px}
-.hero-btn,.service-btn,.order-btn,.admin-btn{display:inline-block;margin-top:18px;padding:11px 22px;background:#087cff;color:white;text-decoration:none;border-radius:8px;font-weight:bold;transition:.3s;border:0;cursor:pointer}
-.hero-btn:hover,.service-btn:hover,.order-btn:hover,.admin-btn:hover{background:#0056b3}
+.hero-btn,.service-btn,.order-btn{display:inline-block;margin-top:18px;padding:11px 22px;background:#087cff;color:white;text-decoration:none;border-radius:8px;font-weight:bold;transition:.3s;border:0;cursor:pointer}
+.hero-btn:hover,.service-btn:hover,.order-btn:hover{background:#0056b3}
 section{padding:55px 20px;max-width:1100px;margin:auto}
 section h2{text-align:center;color:#168cff;margin-bottom:30px;font-size:28px}
 .services,.portfolio,.pricing,.reviews,.faq-container,.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
@@ -48,7 +48,6 @@ section h2{text-align:center;color:#168cff;margin-bottom:30px;font-size:28px}
 .social-links a{display:inline-block;color:#168cff;margin:8px;text-decoration:none}
 .policy{text-align:left}
 .policy h3{color:#168cff;margin:18px 0 6px}
-.admin-note{border:1px solid #087cff;background:#0d1a2d;padding:20px;border-radius:12px;color:#ddd;max-width:800px;margin:auto;text-align:center}
 .badge-note{font-size:14px;color:#9db9d8;margin-top:10px}
 footer{background:#050914;text-align:center;padding:20px;color:#aaa;border-top:2px solid #087cff}
 footer a{color:#168cff;text-decoration:none}
@@ -70,8 +69,6 @@ section{padding:40px 15px}
 .gallery-card h3{color:#168cff;margin:10px 0}
 .result-note{color:#9db9d8;text-align:center;margin:12px 0}
 .whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:20;background:#087cff;color:white;text-decoration:none;padding:12px 16px;border-radius:30px;font-weight:bold;box-shadow:0 4px 16px #0008}
-.admin-input{width:100%;padding:12px;margin:10px 0;background:#080d18;color:white;border:1px solid #23466f;border-radius:7px;font-size:15px}
-.admin-note button{margin:12px 5px}
 @media(max-width:600px){
 .tool-panel{padding:16px}
 .whatsapp-float{right:10px;bottom:10px}
@@ -95,7 +92,6 @@ section{padding:40px 15px}
 <a href="#faq">FAQ</a>
 <a href="#order">Order</a>
 <a href="#tracking">Track Order</a>
-<a href="#admin">Admin</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
@@ -289,35 +285,6 @@ section{padding:40px 15px}
 </div>
 </section>
 
-<!-- SUPABASE ADMIN LOGIN -->
-<section id="admin">
-<h2>Admin Login & Dashboard</h2>
-
-<div class="admin-note" id="adminLogin">
-<h3 style="color:#168cff">🔐 HADI TECHNOLOGIES Admin Login</h3>
-<p>Private administrator access only.</p>
-
-<label for="adminEmail">Admin Email</label>
-<input class="admin-input" id="adminEmail" type="email" value="aaryanmustafa180@gmail.com" readonly>
-
-<label for="adminPassword">Admin Password</label>
-<input class="admin-input" id="adminPassword" type="password" placeholder="Enter your admin password" autocomplete="current-password">
-
-<button class="admin-btn" id="adminLoginButton" type="button" onclick="adminLogin()">Login</button>
-<p id="adminMessage" class="badge-note" role="status" aria-live="polite"></p>
-</div>
-
-<div class="admin-note" id="adminDashboard" hidden>
-<h3 style="color:#168cff">✅ Admin Dashboard</h3>
-<p>Welcome to HADI TECHNOLOGIES Admin Panel.</p>
-<p>Admin email: aaryanmustafa180@gmail.com</p>
-<a class="admin-btn" href="https://github.com/aaryanmustafa180-debug/HADI-WEBSITE" target="_blank" rel="noopener">Manage Website on GitHub</a>
-<br>
-<button class="admin-btn" type="button" onclick="adminLogout()">Logout</button>
-<p id="dashboardMessage" class="badge-note" role="status"></p>
-</div>
-</section>
-
 <section id="business-hours">
 <h2>Business Hours</h2>
 <div class="info-card">
@@ -441,7 +408,7 @@ section{padding:40px 15px}
 <h3>Customer Account System</h3>
 <p>Customer sign-in and saved order history are not enabled yet. A secure database and authentication service must be connected before collecting passwords or creating accounts.</p>
 <h3 style="color:#168cff;margin-top:18px">Secure Uploads & Automatic Order Tracking</h3>
-<p>Customer picture sharing currently works through WhatsApp. Automatic uploads, private admin login, order records and live tracking require a backend service. This static website will not pretend to save files or protect passwords.</p>
+<p>Customer picture sharing currently works through WhatsApp. Automatic uploads, order records and live tracking require a backend service. This static website will not pretend to save files or protect passwords.</p>
 </div>
 </section>
 
@@ -453,12 +420,7 @@ section{padding:40px 15px}
 
 <a class="whatsapp-float" href="https://wa.me/923159548192" target="_blank" rel="noopener" aria-label="Chat with HADI TECHNOLOGIES on WhatsApp">WhatsApp Chat</a>
 
-<!-- Supabase JavaScript library -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
 <script>
-/* Existing website features */
-
 let activeGalleryFilter = 'all';
 
 function setGalleryFilter(category, button){
@@ -517,112 +479,6 @@ function sendEnquiry(event){
 
  window.location.href='mailto:aaryanmustafa180@gmail.com?subject='+subject+'&body='+body;
 }
-
-/* Supabase Admin Login */
-
-const SUPABASE_URL = 'https://iwhufegfgvqdvybdmyid.supabase.co';
-const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_qQA57tBIezr1ci3evyyZUw_3DKDKSGT';
-const ADMIN_EMAIL = 'aaryanmustafa180@gmail.com';
-
-const sb = window.supabase.createClient(
- SUPABASE_URL,
- SUPABASE_PUBLISHABLE_KEY
-);
-
-function showAdminLogin(message=''){
- document.getElementById('adminLogin').hidden=false;
- document.getElementById('adminDashboard').hidden=true;
- document.getElementById('adminMessage').textContent=message;
-}
-
-async function checkAdmin(){
- const loginButton=document.getElementById('adminLoginButton');
-
- const {data:sessionData,error:sessionError}=await sb.auth.getSession();
-
- if(sessionError || !sessionData.session){
-  showAdminLogin();
-  return;
- }
-
- const user=sessionData.session.user;
-
- if(!user || user.email?.toLowerCase()!==ADMIN_EMAIL){
-  await sb.auth.signOut();
-  showAdminLogin('This account is not authorized.');
-  return;
- }
-
- const {data,error}=await sb
-  .from('admin_users')
-  .select('user_id')
-  .eq('user_id',user.id)
-  .maybeSingle();
-
- if(error || !data){
-  await sb.auth.signOut();
-  showAdminLogin('Admin access not authorized. Please check the admin record and database policy.');
-  return;
- }
-
- document.getElementById('adminLogin').hidden=true;
- document.getElementById('adminDashboard').hidden=false;
- document.getElementById('dashboardMessage').textContent='You are securely signed in.';
-}
-
-async function adminLogin(){
- const password=document.getElementById('adminPassword').value;
- const message=document.getElementById('adminMessage');
- const button=document.getElementById('adminLoginButton');
-
- if(!password){
-  message.textContent='Please enter your password.';
-  return;
- }
-
- button.disabled=true;
- button.textContent='Please wait...';
- message.textContent='Checking login...';
-
- try{
-  const {error}=await sb.auth.signInWithPassword({
-   email:ADMIN_EMAIL,
-   password:password
-  });
-
-  document.getElementById('adminPassword').value='';
-
-  if(error){
-   message.textContent='Login failed. Please check your email account and password.';
-   await sb.auth.signOut();
-   return;
-  }
-
-  await checkAdmin();
- }catch(error){
-  message.textContent='Connection problem. Please try again.';
- }finally{
-  button.disabled=false;
-  button.textContent='Login';
- }
-}
-
-async function adminLogout(){
- await sb.auth.signOut();
- document.getElementById('adminPassword').value='';
- document.getElementById('dashboardMessage').textContent='';
- showAdminLogin('You have logged out.');
-}
-
-/* Check existing login when the page opens */
-checkAdmin();
-
-/* Keep the dashboard hidden when the admin signs out */
-sb.auth.onAuthStateChange((event,session)=>{
- if(event==='SIGNED_OUT'){
-  showAdminLogin('You have logged out.');
- }
-});
 </script>
 
 </body>
