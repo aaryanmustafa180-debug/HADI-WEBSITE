@@ -10,31 +10,40 @@
 :root{--blue:#168cff;--bg:#080d18;--panel:#111d31;--muted:#c7d2e1}
 *{box-sizing:border-box;scroll-behavior:smooth}
 body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:#fff;line-height:1.65}
-a{color:var(--blue)} header{background:#050914;padding:20px 14px;text-align:center;border-bottom:2px solid var(--blue)}
-header h1{color:var(--blue);margin:0;font-size:30px} header p{color:#ccc;margin:4px}
-nav{margin-top:12px} nav a{display:inline-block;color:white;text-decoration:none;margin:5px 8px} nav a:hover{color:var(--blue)}
+a{color:var(--blue)}
+header{background:#050914;padding:20px 14px;text-align:center;border-bottom:2px solid var(--blue)}
+header h1{color:var(--blue);margin:0;font-size:30px}
+header p{color:#ccc;margin:4px}
+nav{margin-top:12px}
+nav a{display:inline-block;color:white;text-decoration:none;margin:5px 8px;transition:color .2s,transform .2s}
+nav a:hover{color:var(--blue);transform:translateY(-2px)}
 .hero{padding:88px 20px;text-align:center;background:linear-gradient(130deg,#07152c,#102d55);animation:fadeUp .8s ease both}
 .hero h2{font-size:clamp(28px,5vw,42px);color:var(--blue);margin:0 0 12px}
-.hero p{color:#e1e9f4}.btn{display:inline-block;margin:12px 5px 0;padding:11px 20px;background:#087cff;color:white;text-decoration:none;border:0;border-radius:8px;font-weight:bold;cursor:pointer;transition:transform .2s,background .2s}
-.btn:hover{background:#0056b3;transform:translateY(-2px)}
+.hero p{color:#e1e9f4}
+.btn{display:inline-block;margin:12px 5px 0;padding:11px 20px;background:#087cff;color:white;text-decoration:none;border:0;border-radius:8px;font-weight:bold;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{background:#0056b3;transform:translateY(-2px);box-shadow:0 6px 18px #087cff44}
 section{max-width:1100px;margin:auto;padding:52px 18px;scroll-margin-top:15px}
 section h2{text-align:center;color:var(--blue);margin:0 0 25px;font-size:28px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
 .panel,.card{background:var(--panel);border:1px solid #173e70;border-radius:12px;padding:22px}
-.card{text-align:center;transition:transform .25s,border-color .25s}
-.card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.card{text-align:center;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--blue);box-shadow:0 10px 25px #0004}
 .card h3,.panel h3{color:var(--blue);margin-top:0}
 .card p,.panel p,.muted{color:var(--muted)}
-.center{text-align:center}.narrow{max-width:760px;margin:auto}
+.center{text-align:center}
+.narrow{max-width:760px;margin:auto}
 .price{color:var(--blue);font-weight:bold}
 form label{display:block;color:var(--blue);margin:13px 0 5px;font-weight:bold}
 input,select,textarea{width:100%;padding:12px;border:1px solid #23466f;border-radius:7px;background:#080d18;color:white;font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
 textarea{min-height:105px;resize:vertical}
 form .btn{width:100%}
 .poster{width:100%;max-height:330px;object-fit:contain;border-radius:8px;background:#080d18}
 .filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 20px}
-.filter{padding:8px 14px;border:1px solid var(--blue);border-radius:20px;background:#142743;color:white;cursor:pointer}
-.filter.active,.filter:hover{background:#087cff}
+.filter{padding:8px 14px;border:1px solid var(--blue);border-radius:20px;background:#142743;color:white;cursor:pointer;transition:background .2s,transform .2s}
+.filter.active,.filter:hover{background:#087cff;transform:translateY(-2px)}
+.gallery-search{max-width:520px;margin:0 auto 18px;display:block}
+.gallery-item[hidden]{display:none!important}
 footer{background:#050914;text-align:center;padding:22px;color:#aaa;border-top:2px solid var(--blue)}
 footer a{color:var(--blue);text-decoration:none}
 .float{position:fixed;right:16px;bottom:16px;z-index:5;background:#087cff;color:white;padding:12px 16px;border-radius:28px;text-decoration:none;font-weight:bold;box-shadow:0 4px 16px #0008}
@@ -44,8 +53,22 @@ footer a{color:var(--blue);text-decoration:none}
 #loader strong{color:var(--blue);margin-top:15px;letter-spacing:2px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-@media(max-width:600px){header h1{font-size:24px}.hero{padding:58px 15px}section{padding:38px 15px}nav a{font-size:14px;margin:4px}}
+/* Scroll reveal animation */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+#feedback-result,#order-result{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+@media(max-width:600px){
+  header h1{font-size:24px}
+  .hero{padding:58px 15px}
+  section{padding:38px 15px}
+  nav a{font-size:14px;margin:4px}
+  .grid{grid-template-columns:1fr}
+  .float{right:10px;bottom:10px;padding:10px 13px}
+}
 </style>
 </head>
 <body>
@@ -69,7 +92,7 @@ footer a{color:var(--blue);text-decoration:none}
 <a class="btn" href="#order">Place an Order</a>
 </div>
 
-<section id="services">
+<section id="services" class="reveal">
 <h2>Our Services</h2>
 <div class="grid">
 <div class="card"><h3>💻 Website Development</h3><p>Modern and responsive website designs.</p><a class="btn" href="#order">Order Now</a></div>
@@ -79,7 +102,7 @@ footer a{color:var(--blue);text-decoration:none}
 </div>
 </section>
 
-<section id="pricing">
+<section id="pricing" class="reveal">
 <h2>Our Pricing</h2>
 <div class="grid">
 <div class="card"><h3>Business Poster</h3><p>Promotional poster design.</p><p class="price">Contact for Price</p></div>
@@ -88,18 +111,19 @@ footer a{color:var(--blue);text-decoration:none}
 </div>
 </section>
 
-<section id="about">
+<section id="about" class="reveal">
 <h2>About Us</h2>
 <div class="panel narrow center"><p>HADI TECHNOLOGIES focuses on technology, creativity and digital solutions. Our goal is to create useful websites and attractive designs for individuals and businesses.</p></div>
 </section>
 
-<section id="portfolio">
+<section id="portfolio" class="reveal">
 <h2>Our Work Gallery</h2>
+<input class="gallery-search" id="gallery-search" type="search" placeholder="Search gallery..." aria-label="Search gallery">
 <div class="filters">
-<button class="filter active" data-filter="all">All</button>
-<button class="filter" data-filter="business">Business</button>
-<button class="filter" data-filter="social">Social Media</button>
-<button class="filter" data-filter="event">Events</button>
+<button type="button" class="filter active" data-filter="all">All</button>
+<button type="button" class="filter" data-filter="business">Business</button>
+<button type="button" class="filter" data-filter="social">Social Media</button>
+<button type="button" class="filter" data-filter="event">Events</button>
 </div>
 <div class="grid" id="gallery">
 <div class="card gallery-item" data-category="business">
@@ -110,19 +134,29 @@ footer a{color:var(--blue);text-decoration:none}
 <div class="card gallery-item" data-category="social"><h3>📱 Social Media Designs</h3><p>More examples can be added when you provide poster images.</p></div>
 <div class="card gallery-item" data-category="event"><h3>🎉 Event & Invitation Designs</h3><p>Gallery space for future event poster examples.</p></div>
 </div>
-<p class="muted center" id="gallery-status">More real portfolio designs can be added when you upload their images.</p>
+<p class="muted center" id="gallery-status" aria-live="polite">More real portfolio designs can be added when you upload their images.</p>
 </section>
 
-<section id="reviews">
+<section id="reviews" class="reveal">
 <h2>Customer Reviews & Feedback</h2>
 <div class="grid">
 <div class="card"><h3>⭐ Customer Feedback</h3><p>Genuine customer reviews will be displayed here after they are received and approved.</p></div>
-<div class="card"><h3>💬 Share Your Experience</h3><p>Send feedback by email. It will not appear publicly until it is reviewed and added.</p>
-<a class="btn" href="mailto:aaryanmustafa180@gmail.com?subject=Customer%20Feedback">Send Feedback</a></div>
+<div class="card"><h3>💬 Share Your Experience</h3><p>Send feedback by email. It will not appear publicly until it is reviewed and added.</p></div>
 </div>
+<form class="panel narrow" id="feedback-form">
+<h3>Send Your Feedback</h3>
+<label for="feedback-name">Your Name</label>
+<input id="feedback-name" name="name" required maxlength="80" placeholder="Enter your name">
+<label for="feedback-email">Your Email</label>
+<input id="feedback-email" name="email" type="email" required maxlength="120" placeholder="Enter your email">
+<label for="feedback-message">Your Feedback</label>
+<textarea id="feedback-message" name="message" required maxlength="1200" placeholder="Write your feedback..."></textarea>
+<button class="btn" type="submit">Prepare Feedback Email</button>
+<p class="muted" id="feedback-result" aria-live="polite">Your email app will open with your feedback. This website does not store feedback.</p>
+</form>
 </section>
 
-<section id="faq">
+<section id="faq" class="reveal">
 <h2>Frequently Asked Questions</h2>
 <div class="grid">
 <div class="panel"><h3>What services do you offer?</h3><p>Website development, graphic designing, business posters and digital solutions.</p></div>
@@ -132,7 +166,7 @@ footer a{color:var(--blue);text-decoration:none}
 </div>
 </section>
 
-<section id="order">
+<section id="order" class="reveal">
 <h2>Place Your Order</h2>
 <form class="panel narrow" id="order-form">
 <label for="customer-name">Your Name</label><input id="customer-name" required maxlength="80" placeholder="Enter your name">
@@ -147,13 +181,13 @@ footer a{color:var(--blue);text-decoration:none}
 <a class="btn" href="https://wa.me/923159548192?text=Hello%20HADI%20TECHNOLOGIES%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a></div>
 </section>
 
-<section id="tracking">
+<section id="tracking" class="reveal">
 <h2>Order Tracking</h2>
 <div class="panel narrow center"><h3>📦 Order Updates</h3><p>Online automatic tracking is not connected yet. Send your order reference by WhatsApp to ask for a manual update.</p>
 <a class="btn" href="https://wa.me/923159548192?text=Hello%2C%20please%20share%20an%20update%20on%20my%20order.%20My%20reference%20is%3A" target="_blank" rel="noopener">Ask for Order Update</a></div>
 </section>
 
-<section id="contact">
+<section id="contact" class="reveal">
 <h2>Contact Us</h2>
 <div class="panel narrow center">
 <p>Email: <a href="mailto:aaryanmustafa180@gmail.com">aaryanmustafa180@gmail.com</a></p>
@@ -163,9 +197,9 @@ footer a{color:var(--blue);text-decoration:none}
 </div>
 </section>
 
-<section id="privacy">
+<section id="privacy" class="reveal">
 <h2>Privacy & Website Information</h2>
-<div class="panel narrow"><p>Information submitted through email or WhatsApp is sent using those services. This static website does not store customer accounts, passwords, uploaded pictures, or order records.</p>
+<div class="panel narrow"><p>Information submitted through email or WhatsApp is sent using those services. This static website does not store customer accounts, passwords, uploaded pictures, feedback, or order records.</p>
 <p>Do not send passwords or sensitive private information. Customer pictures are shared directly through WhatsApp and are not uploaded to this website.</p>
 <p>Order reference codes are generated in the browser for convenience only; they are not proof of a stored or confirmed order.</p></div>
 </section>
@@ -180,26 +214,68 @@ footer a{color:var(--blue);text-decoration:none}
 
 <script>
 /* Hide the loading screen after the page is ready, with a fallback timeout. */
-function hideLoader(){const loader=document.getElementById('loader');if(loader)loader.classList.add('hidden');}
+function hideLoader(){
+  const loader=document.getElementById('loader');
+  if(loader) loader.classList.add('hidden');
+}
 window.addEventListener('load',hideLoader);
 setTimeout(hideLoader,3500);
 
-/* Filter portfolio examples by category. */
+/* Reveal sections smoothly as they enter the screen. */
+const revealItems=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  const revealObserver=new IntersectionObserver((entries,observer)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  },{threshold:0.08});
+  revealItems.forEach(item=>revealObserver.observe(item));
+}else{
+  revealItems.forEach(item=>item.classList.add('visible'));
+}
+
+/* Filter and search portfolio examples together. */
 const filterButtons=document.querySelectorAll('.filter');
+const galleryItems=document.querySelectorAll('.gallery-item');
+const gallerySearch=document.getElementById('gallery-search');
+let activeFilter='all';
+
+function updateGallery(){
+  const query=gallerySearch.value.trim().toLowerCase();
+  let count=0;
+  galleryItems.forEach(item=>{
+    const categoryMatch=activeFilter==='all'||item.dataset.category===activeFilter;
+    const textMatch=item.textContent.toLowerCase().includes(query);
+    const show=categoryMatch&&textMatch;
+    item.hidden=!show;
+    if(show) count++;
+  });
+  document.getElementById('gallery-status').textContent=count+' gallery item(s) shown. More real portfolio designs can be added when you upload their images.';
+}
 filterButtons.forEach(button=>button.addEventListener('click',()=>{
   filterButtons.forEach(b=>b.classList.remove('active'));
   button.classList.add('active');
-  const selected=button.dataset.filter;
-  let count=0;
-  document.querySelectorAll('.gallery-item').forEach(item=>{
-    const show=selected==='all'||item.dataset.category===selected;
-    item.hidden=!show;
-    if(show)count++;
-  });
-  document.getElementById('gallery-status').textContent=count+' gallery item(s) shown.';
+  activeFilter=button.dataset.filter;
+  updateGallery();
 }));
+gallerySearch.addEventListener('input',updateGallery);
 
-/* Create a local reference code and prepare an email draft. */
+/* Send customer feedback through the visitor's email app. */
+document.getElementById('feedback-form').addEventListener('submit',event=>{
+  event.preventDefault();
+  const name=document.getElementById('feedback-name').value.trim();
+  const email=document.getElementById('feedback-email').value.trim();
+  const message=document.getElementById('feedback-message').value.trim();
+  const subject=encodeURIComponent('Customer Feedback - HADI TECHNOLOGIES');
+  const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nFeedback: '+message);
+  document.getElementById('feedback-result').textContent='Your email app should open with your feedback. Please press Send in your email app.';
+  window.location.href='mailto:aaryanmustafa180@gmail.com?subject='+subject+'&body='+body;
+});
+
+/* Generate a temporary reference code and prepare an order email. */
 document.getElementById('order-form').addEventListener('submit',event=>{
   event.preventDefault();
   const name=document.getElementById('customer-name').value.trim();
