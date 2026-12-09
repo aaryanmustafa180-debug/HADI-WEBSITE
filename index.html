@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,480 +5,213 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HADI TECHNOLOGIES | Websites, Posters & Digital Solutions</title>
 <meta name="description" content="HADI TECHNOLOGIES offers website development, graphic designing, business posters and digital solutions.">
-<meta name="keywords" content="HADI TECHNOLOGIES, website development, business posters, graphic design, digital solutions">
-<meta name="author" content="HADI TECHNOLOGIES">
 <meta name="theme-color" content="#080d18">
-
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#080d18;color:white;line-height:1.6}
-header{background:#050914;padding:22px 15px;text-align:center;border-bottom:2px solid #087cff}
-header h1{color:#168cff;font-size:30px}
-header p{color:#ccc}
-nav{margin-top:15px}
-nav a{color:white;text-decoration:none;margin:8px;display:inline-block}
-nav a:hover{color:#168cff}
-.hero{text-align:center;padding:90px 20px;background:linear-gradient(135deg,#07152c,#102d55)}
-.hero h2{font-size:38px;color:#168cff;margin-bottom:15px}
-.hero p{color:#ddd;font-size:17px}
-.hero-btn,.service-btn,.order-btn{display:inline-block;margin-top:18px;padding:11px 22px;background:#087cff;color:white;text-decoration:none;border-radius:8px;font-weight:bold;transition:.3s;border:0;cursor:pointer}
-.hero-btn:hover,.service-btn:hover,.order-btn:hover{background:#0056b3}
-section{padding:55px 20px;max-width:1100px;margin:auto}
-section h2{text-align:center;color:#168cff;margin-bottom:30px;font-size:28px}
-.services,.portfolio,.pricing,.reviews,.faq-container,.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.service,.project,.price-card,.review-card,.faq-card,.info-card,.feature-card{background:#111d31;padding:25px;border:1px solid #173e70;border-radius:12px;text-align:center}
-.service h3,.project h3,.price-card h3,.review-card h3,.faq-card h3,.info-card h3,.feature-card h3{color:#168cff;margin-bottom:12px}
-.service p,.project p,.price-card p,.review-card p,.faq-card p,.info-card p,.feature-card p{color:#ccc}
-.about,.why,.policy{color:#ccc;max-width:850px;margin:auto;text-align:center}
-.price-card{background:#101a2e}
-.price-card .price{color:#168cff;font-weight:bold;margin-top:12px}
-.project img{width:100%;border-radius:10px;margin-top:12px}
-.review-card{border-color:#087cff}
-.review-card .review-status{color:#168cff;font-size:14px;margin-top:10px}
-.contact{text-align:center}
-.contact a,.policy a{color:#168cff;text-decoration:none;font-weight:bold}
-.faq-card{text-align:left}
-.order-form{max-width:650px;margin:auto;background:#111d31;padding:25px;border:1px solid #087cff;border-radius:12px}
-.order-form label{display:block;margin-top:15px;color:#168cff}
-.order-form input,.order-form select,.order-form textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #23466f;border-radius:7px;background:#080d18;color:white;font-size:15px}
-.order-form textarea{min-height:110px;resize:vertical}
-.order-form button{width:100%}
-.info-card{max-width:850px;margin:20px auto}
-.social-links a{display:inline-block;color:#168cff;margin:8px;text-decoration:none}
-.policy{text-align:left}
-.policy h3{color:#168cff;margin:18px 0 6px}
-.badge-note{font-size:14px;color:#9db9d8;margin-top:10px}
-footer{background:#050914;text-align:center;padding:20px;color:#aaa;border-top:2px solid #087cff}
-footer a{color:#168cff;text-decoration:none}
-@media(max-width:600px){
-header h1{font-size:24px}
-.hero{padding:60px 15px}
-.hero h2{font-size:28px}
-nav a{margin:5px;font-size:14px}
-section{padding:40px 15px}
-}
-.tool-panel{max-width:900px;margin:20px auto;background:#111d31;border:1px solid #173e70;border-radius:12px;padding:22px}
-.tool-panel input,.tool-panel select,.tool-panel textarea{width:100%;padding:12px;margin:8px 0 14px;border:1px solid #23466f;border-radius:7px;background:#080d18;color:#fff}
-.tool-panel label{display:block;color:#168cff;font-weight:bold}
-.filter-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:12px 0 22px}
-.filter-btn{background:#142743;color:#fff;border:1px solid #087cff;padding:9px 14px;border-radius:20px;cursor:pointer}
-.filter-btn.active,.filter-btn:hover{background:#087cff}
-.gallery-card{background:#111d31;border:1px solid #173e70;border-radius:12px;padding:18px;text-align:center}
-.gallery-card img{width:100%;max-height:320px;object-fit:contain;border-radius:8px}
-.gallery-card h3{color:#168cff;margin:10px 0}
-.result-note{color:#9db9d8;text-align:center;margin:12px 0}
-.whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:20;background:#087cff;color:white;text-decoration:none;padding:12px 16px;border-radius:30px;font-weight:bold;box-shadow:0 4px 16px #0008}
-@media(max-width:600px){
-.tool-panel{padding:16px}
-.whatsapp-float{right:10px;bottom:10px}
-}
+:root{--blue:#168cff;--bg:#080d18;--panel:#111d31;--muted:#c7d2e1}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:#fff;line-height:1.65}
+a{color:var(--blue)} header{background:#050914;padding:20px 14px;text-align:center;border-bottom:2px solid var(--blue)}
+header h1{color:var(--blue);margin:0;font-size:30px} header p{color:#ccc;margin:4px}
+nav{margin-top:12px} nav a{display:inline-block;color:white;text-decoration:none;margin:5px 8px} nav a:hover{color:var(--blue)}
+.hero{padding:88px 20px;text-align:center;background:linear-gradient(130deg,#07152c,#102d55);animation:fadeUp .8s ease both}
+.hero h2{font-size:clamp(28px,5vw,42px);color:var(--blue);margin:0 0 12px}
+.hero p{color:#e1e9f4}.btn{display:inline-block;margin:12px 5px 0;padding:11px 20px;background:#087cff;color:white;text-decoration:none;border:0;border-radius:8px;font-weight:bold;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:#0056b3;transform:translateY(-2px)}
+section{max-width:1100px;margin:auto;padding:52px 18px;scroll-margin-top:15px}
+section h2{text-align:center;color:var(--blue);margin:0 0 25px;font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.panel,.card{background:var(--panel);border:1px solid #173e70;border-radius:12px;padding:22px}
+.card{text-align:center;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.card h3,.panel h3{color:var(--blue);margin-top:0}
+.card p,.panel p,.muted{color:var(--muted)}
+.center{text-align:center}.narrow{max-width:760px;margin:auto}
+.price{color:var(--blue);font-weight:bold}
+form label{display:block;color:var(--blue);margin:13px 0 5px;font-weight:bold}
+input,select,textarea{width:100%;padding:12px;border:1px solid #23466f;border-radius:7px;background:#080d18;color:white;font:inherit}
+textarea{min-height:105px;resize:vertical}
+form .btn{width:100%}
+.poster{width:100%;max-height:330px;object-fit:contain;border-radius:8px;background:#080d18}
+.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 20px}
+.filter{padding:8px 14px;border:1px solid var(--blue);border-radius:20px;background:#142743;color:white;cursor:pointer}
+.filter.active,.filter:hover{background:#087cff}
+footer{background:#050914;text-align:center;padding:22px;color:#aaa;border-top:2px solid var(--blue)}
+footer a{color:var(--blue);text-decoration:none}
+.float{position:fixed;right:16px;bottom:16px;z-index:5;background:#087cff;color:white;padding:12px 16px;border-radius:28px;text-decoration:none;font-weight:bold;box-shadow:0 4px 16px #0008}
+#loader{position:fixed;inset:0;z-index:1000;background:#080d18;display:flex;align-items:center;justify-content:center;flex-direction:column;transition:opacity .35s,visibility .35s}
+#loader.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.spinner{width:48px;height:48px;border:4px solid #24466d;border-top-color:var(--blue);border-radius:50%;animation:spin .8s linear infinite}
+#loader strong{color:var(--blue);margin-top:15px;letter-spacing:2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-width:600px){header h1{font-size:24px}.hero{padding:58px 15px}section{padding:38px 15px}nav a{font-size:14px;margin:4px}}
 </style>
 </head>
-
 <body>
+<div id="loader" aria-label="Loading website"><div class="spinner"></div><strong>HADI TECHNOLOGIES</strong><span class="muted">Loading...</span></div>
 
 <header>
 <h1>HADI TECHNOLOGIES</h1>
 <p>Technology • Creativity • Digital Solutions</p>
-<nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#pricing">Pricing</a>
-<a href="#about">About</a>
-<a href="#why">Why Us</a>
-<a href="#portfolio">Portfolio</a>
-<a href="#reviews">Reviews</a>
-<a href="#faq">FAQ</a>
-<a href="#order">Order</a>
-<a href="#tracking">Track Order</a>
-<a href="#contact">Contact</a>
+<nav aria-label="Main navigation">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#pricing">Pricing</a>
+<a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#reviews">Reviews</a>
+<a href="#order">Order</a><a href="#tracking">Track Order</a><a href="#contact">Contact</a>
 </nav>
 </header>
 
+<main>
 <div class="hero" id="home">
 <h2>Welcome to HADI TECHNOLOGIES</h2>
 <p>Creative Ideas. Smart Technology. Digital Solutions.</p>
-<a href="#services" class="hero-btn">Explore Services</a>
+<a class="btn" href="#services">Explore Services</a>
+<a class="btn" href="#order">Place an Order</a>
 </div>
 
 <section id="services">
 <h2>Our Services</h2>
-<div class="services">
-<div class="service">
-<h3>💻 Website Development</h3>
-<p>Modern and responsive website designs.</p>
-<a href="#order" class="service-btn">Order Now</a>
-</div>
-<div class="service">
-<h3>🎨 Graphic Designing</h3>
-<p>Creative graphic design solutions.</p>
-<a href="#order" class="service-btn">Order Now</a>
-</div>
-<div class="service">
-<h3>🖼️ Business Posters</h3>
-<p>Professional promotional posters.</p>
-<a href="#portfolio" class="service-btn">View Portfolio</a>
-<a href="#order" class="service-btn">Order Now</a>
-</div>
-<div class="service">
-<h3>⚙️ Digital Solutions</h3>
-<p>Smart digital solutions for your needs.</p>
-<a href="#order" class="service-btn">Contact Us</a>
-</div>
+<div class="grid">
+<div class="card"><h3>💻 Website Development</h3><p>Modern and responsive website designs.</p><a class="btn" href="#order">Order Now</a></div>
+<div class="card"><h3>🎨 Graphic Designing</h3><p>Creative graphics for your ideas and business.</p><a class="btn" href="#order">Order Now</a></div>
+<div class="card"><h3>🖼️ Business Posters</h3><p>Promotional posters and social media designs.</p><a class="btn" href="#portfolio">View Portfolio</a></div>
+<div class="card"><h3>⚙️ Digital Solutions</h3><p>Practical digital solutions for your needs.</p><a class="btn" href="#contact">Contact Us</a></div>
 </div>
 </section>
 
 <section id="pricing">
-<h2>Our Pricing Plans</h2>
-<div class="pricing">
-<div class="price-card">
-<h3>🎨 Business Poster</h3>
-<p>Creative promotional poster design.</p>
-<p class="price">Contact for Price</p>
-<a href="#order" class="order-btn">Get Details</a>
-</div>
-<div class="price-card">
-<h3>💻 Website Design</h3>
-<p>Modern and responsive website.</p>
-<p class="price">Contact for Price</p>
-<a href="#order" class="order-btn">Get Details</a>
-</div>
-<div class="price-card">
-<h3>🖌️ Graphic Design</h3>
-<p>Creative graphics and digital artwork.</p>
-<p class="price">Contact for Price</p>
-<a href="#order" class="order-btn">Get Details</a>
-</div>
+<h2>Our Pricing</h2>
+<div class="grid">
+<div class="card"><h3>Business Poster</h3><p>Promotional poster design.</p><p class="price">Contact for Price</p></div>
+<div class="card"><h3>Website Design</h3><p>Responsive website project.</p><p class="price">Contact for Price</p></div>
+<div class="card"><h3>Graphic Design</h3><p>Custom digital artwork.</p><p class="price">Contact for Price</p></div>
 </div>
 </section>
 
 <section id="about">
 <h2>About Us</h2>
-<div class="about">
-<p>HADI TECHNOLOGIES is focused on technology, creativity and digital solutions. Our goal is to create useful websites and attractive designs for individuals and businesses.</p>
-</div>
-</section>
-
-<section id="why">
-<h2>Why Choose HADI TECHNOLOGIES?</h2>
-<div class="why">
-<p>✔ Creative Designs</p>
-<p>✔ Modern Technology</p>
-<p>✔ Responsive Websites</p>
-<p>✔ Focus on Quality</p>
-</div>
+<div class="panel narrow center"><p>HADI TECHNOLOGIES focuses on technology, creativity and digital solutions. Our goal is to create useful websites and attractive designs for individuals and businesses.</p></div>
 </section>
 
 <section id="portfolio">
 <h2>Our Work Gallery</h2>
-<div class="portfolio">
-<div class="project">
-<h3>💻 Website Designs</h3>
-<p>Creative and responsive website projects.</p>
+<div class="filters">
+<button class="filter active" data-filter="all">All</button>
+<button class="filter" data-filter="business">Business</button>
+<button class="filter" data-filter="social">Social Media</button>
+<button class="filter" data-filter="event">Events</button>
 </div>
-<div class="project">
-<h3>🎨 Business Posters</h3>
-<img src="88c4551c-5d0a-4aa3-9bbc-93cdcc1b733a.png" alt="HADI TECHNOLOGIES Poster">
-<p>Professional promotional poster designs.</p>
-<a class="service-btn" href="https://wa.me/923159548192?text=I%20want%20to%20order%20the%20HADI%20TECHNOLOGIES%20poster%20shown%20on%20your%20website." target="_blank" rel="noopener">Select This Poster on WhatsApp</a>
+<div class="grid" id="gallery">
+<div class="card gallery-item" data-category="business">
+<img class="poster" src="88c4551c-5d0a-4aa3-9bbc-93cdcc1b733a.png" alt="HADI TECHNOLOGIES business poster">
+<h3>HADI TECHNOLOGIES Poster</h3><p>Business poster design</p>
+<a class="btn" href="https://wa.me/923159548192?text=Hello%2C%20I%20want%20a%20business%20poster." target="_blank" rel="noopener">Order Similar Poster</a>
 </div>
-<div class="project">
-<h3>🖌️ Graphic Designs</h3>
-<p>Creative graphics and digital artwork.</p>
+<div class="card gallery-item" data-category="social"><h3>📱 Social Media Designs</h3><p>More examples can be added when you provide poster images.</p></div>
+<div class="card gallery-item" data-category="event"><h3>🎉 Event & Invitation Designs</h3><p>Gallery space for future event poster examples.</p></div>
 </div>
-</div>
-<p class="badge-note" style="text-align:center">More poster designs will be displayed here when added to the website gallery.</p>
+<p class="muted center" id="gallery-status">More real portfolio designs can be added when you upload their images.</p>
 </section>
 
 <section id="reviews">
-<h2>Customer Reviews</h2>
-<div class="reviews">
-<div class="review-card">
-<h3>⭐ Customer Feedback</h3>
-<p>Customer reviews will appear here after receiving genuine feedback.</p>
-<p class="review-status">Your feedback matters!</p>
-</div>
-<div class="review-card">
-<h3>💬 Share Your Experience</h3>
-<p>Worked with HADI TECHNOLOGIES? Send us your feedback by email.</p>
-<a href="mailto:aaryanmustafa180@gmail.com?subject=Customer%20Feedback" class="service-btn">Send Feedback</a>
-</div>
+<h2>Customer Reviews & Feedback</h2>
+<div class="grid">
+<div class="card"><h3>⭐ Customer Feedback</h3><p>Genuine customer reviews will be displayed here after they are received and approved.</p></div>
+<div class="card"><h3>💬 Share Your Experience</h3><p>Send feedback by email. It will not appear publicly until it is reviewed and added.</p>
+<a class="btn" href="mailto:aaryanmustafa180@gmail.com?subject=Customer%20Feedback">Send Feedback</a></div>
 </div>
 </section>
 
 <section id="faq">
 <h2>Frequently Asked Questions</h2>
-<div class="faq-container">
-<div class="faq-card">
-<h3>1. What services do you offer?</h3>
-<p>We offer website development, graphic designing, business posters and digital solutions.</p>
-</div>
-<div class="faq-card">
-<h3>2. How can I place an order?</h3>
-<p>Choose a design or describe your project, then contact us on WhatsApp to place your order.</p>
-</div>
-<div class="faq-card">
-<h3>3. How much do your services cost?</h3>
-<p>Prices depend on the project. Contact us to discuss your requirements.</p>
-</div>
-<div class="faq-card">
-<h3>4. How can I contact you?</h3>
-<p>You can contact us using our email address or WhatsApp.</p>
-</div>
-<div class="faq-card">
-<h3>5. Do you create custom designs?</h3>
-<p>Yes. You can describe your design requirements in WhatsApp.</p>
-</div>
-<div class="faq-card">
-<h3>6. When will my order be completed?</h3>
-<p>Delivery time depends on the type and details of your project.</p>
-</div>
+<div class="grid">
+<div class="panel"><h3>What services do you offer?</h3><p>Website development, graphic designing, business posters and digital solutions.</p></div>
+<div class="panel"><h3>How can I order?</h3><p>Fill in the order form or contact us using the contact details below.</p></div>
+<div class="panel"><h3>How much does it cost?</h3><p>Prices depend on the project. Contact us to discuss your requirements.</p></div>
+<div class="panel"><h3>Can I request a custom design?</h3><p>Yes. Describe your idea and requirements in your message.</p></div>
 </div>
 </section>
 
 <section id="order">
 <h2>Place Your Order</h2>
-<form class="order-form" action="mailto:aaryanmustafa180@gmail.com" method="post" enctype="text/plain">
-<label for="customer-name">Your Name</label>
-<input type="text" id="customer-name" name="Customer Name" placeholder="Enter your name" required>
-<label for="customer-email">Your Email</label>
-<input type="email" id="customer-email" name="Customer Email" placeholder="Enter your email" required>
+<form class="panel narrow" id="order-form">
+<label for="customer-name">Your Name</label><input id="customer-name" required maxlength="80" placeholder="Enter your name">
+<label for="customer-email">Your Email</label><input id="customer-email" type="email" required maxlength="120" placeholder="Enter your email">
 <label for="service">Select a Service</label>
-<select id="service" name="Service" required>
-<option value="">Choose a service</option>
-<option>Website Development</option>
-<option>Graphic Designing</option>
-<option>Business Posters</option>
-<option>Digital Solutions</option>
-</select>
-<label for="details">Project Details</label>
-<textarea id="details" name="Project Details" placeholder="Describe what you need..." required></textarea>
-<button type="submit" class="order-btn">Send Order by Email</button>
+<select id="service" required><option value="">Choose a service</option><option>Website Development</option><option>Graphic Designing</option><option>Business Posters</option><option>Digital Solutions</option></select>
+<label for="details">Project Details</label><textarea id="details" required maxlength="1500" placeholder="Describe what you need..."></textarea>
+<button class="btn" type="submit">Prepare Order Email</button>
+<p class="muted" id="order-result" aria-live="polite">An order reference will be generated in your browser and included in your email draft. It is not saved in an online order database.</p>
 </form>
-<p style="text-align:center;color:#aaa;margin-top:15px">Your email application may open to send the order.</p>
-<div class="info-card">
-<h3>Prefer WhatsApp?</h3>
-<p>Send your order details directly to HADI TECHNOLOGIES.</p>
-<p>If you want to share your own picture, attach it in the WhatsApp chat before sending.</p>
-<a class="order-btn" href="https://wa.me/923159548192?text=Hello%20HADI%20TECHNOLOGIES%2C%20I%20want%20to%20place%20an%20order.%20Please%20guide%20me." target="_blank" rel="noopener">Order on WhatsApp</a>
-</div>
-</section>
-
-<section id="customer-upload">
-<h2>Send Your Picture</h2>
-<div class="info-card">
-<h3>📷 Customer Picture Submission</h3>
-<p>Want a poster made using your own picture or logo? Open WhatsApp, attach your image, and send your design instructions.</p>
-<a class="order-btn" href="https://wa.me/923159548192?text=Hello%20HADI%20TECHNOLOGIES%2C%20I%20want%20to%20send%20a%20picture%20for%20my%20design." target="_blank" rel="noopener">Send Picture on WhatsApp</a>
-<p class="badge-note">Your picture is sent directly in WhatsApp; it is not automatically uploaded to this website.</p>
-</div>
+<div class="panel narrow center"><h3>Prefer WhatsApp?</h3><p>For a picture-based poster, you can attach your image in the WhatsApp chat.</p>
+<a class="btn" href="https://wa.me/923159548192?text=Hello%20HADI%20TECHNOLOGIES%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a></div>
 </section>
 
 <section id="tracking">
 <h2>Order Tracking</h2>
-<div class="info-card">
-<h3>📦 Check Your Order Status</h3>
-<p>For an order update, message us on WhatsApp with your order name or reference details.</p>
-<a class="order-btn" href="https://wa.me/923159548192?text=Hello%20HADI%20TECHNOLOGIES%2C%20please%20share%20an%20update%20on%20my%20order.%20My%20name%20or%20order%20reference%20is%3A" target="_blank" rel="noopener">Ask for Order Update</a>
-<p class="badge-note">Automatic online tracking will need a secure database; this button sends a manual status request.</p>
-</div>
-</section>
-
-<section id="business-hours">
-<h2>Business Hours</h2>
-<div class="info-card">
-<h3>🕒 Working Hours</h3>
-<p>Working hours are arranged by appointment.</p>
-<p>Please contact us by email for availability.</p>
-</div>
-</section>
-
-<section id="social">
-<h2>Follow Us</h2>
-<div class="info-card social-links">
-<p>Our social media links will be added soon.</p>
-<p>Stay connected with HADI TECHNOLOGIES!</p>
-<span>YouTube — Coming Soon</span><br>
-<span>Facebook — Coming Soon</span><br>
-<span>Instagram — Coming Soon</span>
-</div>
+<div class="panel narrow center"><h3>📦 Order Updates</h3><p>Online automatic tracking is not connected yet. Send your order reference by WhatsApp to ask for a manual update.</p>
+<a class="btn" href="https://wa.me/923159548192?text=Hello%2C%20please%20share%20an%20update%20on%20my%20order.%20My%20reference%20is%3A" target="_blank" rel="noopener">Ask for Order Update</a></div>
 </section>
 
 <section id="contact">
 <h2>Contact Us</h2>
-<div class="contact">
-<p>Want to work with us?</p>
-<p>Email:</p>
-<a href="mailto:aaryanmustafa180@gmail.com">aaryanmustafa180@gmail.com</a>
-<p style="margin-top:15px">WhatsApp:</p>
-<a href="https://wa.me/923159548192" target="_blank" rel="noopener">Chat with HADI TECHNOLOGIES</a>
+<div class="panel narrow center">
+<p>Email: <a href="mailto:aaryanmustafa180@gmail.com">aaryanmustafa180@gmail.com</a></p>
+<p>WhatsApp: <a href="https://wa.me/923159548192" target="_blank" rel="noopener">Chat with HADI TECHNOLOGIES</a></p>
+<div class="muted"><p>Social media profiles will be linked here when their official URLs are provided.</p>
+<p>YouTube — Coming Soon | Facebook — Coming Soon | Instagram — Coming Soon</p></div>
 </div>
 </section>
 
 <section id="privacy">
-<h2>Privacy Policy</h2>
-<div class="policy">
-<h3>Information We Receive</h3>
-<p>When you contact us or submit an order, you may provide your name, email address and project details.</p>
-<h3>How We Use Information</h3>
-<p>Information you send is used to understand your request and respond to your enquiry.</p>
-<h3>Information Sharing</h3>
-<p>We do not intend to sell your personal information. Please do not send passwords or sensitive private details through the order form.</p>
-<h3>Customer Pictures</h3>
-<p>Pictures sent through WhatsApp are handled in that messaging service. Do not send private or sensitive images.</p>
-<h3>Contact</h3>
-<p>For privacy questions, contact: <a href="mailto:aaryanmustafa180@gmail.com">aaryanmustafa180@gmail.com</a></p>
-</div>
+<h2>Privacy & Website Information</h2>
+<div class="panel narrow"><p>Information submitted through email or WhatsApp is sent using those services. This static website does not store customer accounts, passwords, uploaded pictures, or order records.</p>
+<p>Do not send passwords or sensitive private information. Customer pictures are shared directly through WhatsApp and are not uploaded to this website.</p>
+<p>Order reference codes are generated in the browser for convenience only; they are not proof of a stored or confirmed order.</p></div>
 </section>
-
-<section id="smart-gallery">
-<h2>Poster Gallery & Search</h2>
-<div class="tool-panel">
-<label for="posterSearch">Search posters and services</label>
-<input id="posterSearch" type="search" placeholder="Search: business, birthday, YouTube..." oninput="filterGallery()">
-<div class="filter-row">
-<button class="filter-btn active" type="button" onclick="setGalleryFilter('all',this)">All</button>
-<button class="filter-btn" type="button" onclick="setGalleryFilter('business',this)">Business</button>
-<button class="filter-btn" type="button" onclick="setGalleryFilter('social',this)">Social Media</button>
-<button class="filter-btn" type="button" onclick="setGalleryFilter('event',this)">Events</button>
-</div>
-
-<div class="portfolio" id="posterGallery">
-<div class="gallery-card" data-category="business" data-search="business hadi technologies poster promotion">
-<img src="88c4551c-5d0a-4aa3-9bbc-93cdcc1b733a.png" alt="HADI TECHNOLOGIES business poster">
-<h3>HADI TECHNOLOGIES Poster</h3>
-<p>Business poster design</p>
-<a class="service-btn" href="https://wa.me/923159548192?text=Hello%20HADI%20TECHNOLOGIES%2C%20I%20want%20to%20order%20a%20business%20poster." target="_blank" rel="noopener">Order Similar Poster</a>
-</div>
-<div class="gallery-card" data-category="social" data-search="social media youtube instagram facebook poster">
-<h3>📱 Social Media Designs</h3>
-<p>More designs will appear here after poster images are added to the GitHub posters folder.</p>
-</div>
-<div class="gallery-card" data-category="event" data-search="birthday wedding event invitation poster">
-<h3>🎉 Event & Invitation Designs</h3>
-<p>Gallery space reserved for event poster examples.</p>
-</div>
-</div>
-<p class="result-note" id="galleryMessage">Upload more poster images to the website repository to expand this gallery.</p>
-</div>
-</section>
-
-<section id="quote-calculator">
-<h2>Quick Price & Service Calculator</h2>
-<div class="tool-panel">
-<label for="quoteService">Choose a service</label>
-<select id="quoteService">
-<option value="">Select a service</option>
-<option>Business Poster</option>
-<option>Graphic Design</option>
-<option>Website Development</option>
-<option>Digital Solutions</option>
-</select>
-<label for="quoteUrgency">When do you need it?</label>
-<select id="quoteUrgency">
-<option>Flexible</option>
-<option>Within 2–3 days</option>
-<option>Urgent – please discuss</option>
-</select>
-<button class="order-btn" type="button" onclick="makeQuote()">Prepare Price Request</button>
-<p class="result-note" id="quoteResult">Choose a service to prepare a price enquiry. Final prices are confirmed after discussing the project.</p>
-</div>
-</section>
-
-<section id="contact-form">
-<h2>Contact & Enquiry Form</h2>
-<div class="tool-panel">
-<form onsubmit="sendEnquiry(event)">
-<label for="enquiryName">Your name</label>
-<input id="enquiryName" required maxlength="80" placeholder="Your name">
-<label for="enquiryEmail">Your email</label>
-<input id="enquiryEmail" type="email" required maxlength="120" placeholder="Your email">
-<label for="enquiryMessage">Your message</label>
-<textarea id="enquiryMessage" required maxlength="1500" rows="5" placeholder="Tell us what you need"></textarea>
-<button class="order-btn" type="submit">Send Enquiry by Email</button>
-</form>
-<p class="result-note">This opens your email app with a prepared message; it does not store submissions on this website.</p>
-</div>
-</section>
-
-<section id="customer-account-info">
-<h2>Customer Account & Online Features</h2>
-<div class="info-card">
-<h3>Customer Account System</h3>
-<p>Customer sign-in and saved order history are not enabled yet. A secure database and authentication service must be connected before collecting passwords or creating accounts.</p>
-<h3 style="color:#168cff;margin-top:18px">Secure Uploads & Automatic Order Tracking</h3>
-<p>Customer picture sharing currently works through WhatsApp. Automatic uploads, order records and live tracking require a backend service. This static website will not pretend to save files or protect passwords.</p>
-</div>
-</section>
+</main>
 
 <footer>
 <p>© 2026 HADI TECHNOLOGIES. All Rights Reserved.</p>
 <p>Technology • Creativity • Digital Solutions</p>
-<p><a href="#privacy">Privacy Policy</a></p>
+<a href="#privacy">Privacy Information</a>
 </footer>
-
-<a class="whatsapp-float" href="https://wa.me/923159548192" target="_blank" rel="noopener" aria-label="Chat with HADI TECHNOLOGIES on WhatsApp">WhatsApp Chat</a>
+<a class="float" href="https://wa.me/923159548192" target="_blank" rel="noopener" aria-label="WhatsApp chat">WhatsApp Chat</a>
 
 <script>
-let activeGalleryFilter = 'all';
+/* Hide the loading screen after the page is ready, with a fallback timeout. */
+function hideLoader(){const loader=document.getElementById('loader');if(loader)loader.classList.add('hidden');}
+window.addEventListener('load',hideLoader);
+setTimeout(hideLoader,3500);
 
-function setGalleryFilter(category, button){
- activeGalleryFilter = category;
- document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
- if(button) button.classList.add('active');
- filterGallery();
-}
+/* Filter portfolio examples by category. */
+const filterButtons=document.querySelectorAll('.filter');
+filterButtons.forEach(button=>button.addEventListener('click',()=>{
+  filterButtons.forEach(b=>b.classList.remove('active'));
+  button.classList.add('active');
+  const selected=button.dataset.filter;
+  let count=0;
+  document.querySelectorAll('.gallery-item').forEach(item=>{
+    const show=selected==='all'||item.dataset.category===selected;
+    item.hidden=!show;
+    if(show)count++;
+  });
+  document.getElementById('gallery-status').textContent=count+' gallery item(s) shown.';
+}));
 
-function filterGallery(){
- const term=(document.getElementById('posterSearch')?.value||'').toLowerCase();
- let shown=0;
-
- document.querySelectorAll('#posterGallery .gallery-card').forEach(card=>{
-  const matchesCategory=activeGalleryFilter==='all'||card.dataset.category===activeGalleryFilter;
-  const matchesText=(card.dataset.search||'').includes(term)||card.innerText.toLowerCase().includes(term);
-  card.style.display=matchesCategory&&matchesText?'block':'none';
-  if(matchesCategory&&matchesText) shown++;
- });
-
- const msg=document.getElementById('galleryMessage');
- if(msg) msg.textContent=shown ? shown+' gallery item(s) found.' : 'No matching gallery items. Try another search.';
-}
-
-function makeQuote(){
- const service=document.getElementById('quoteService').value;
- const urgency=document.getElementById('quoteUrgency').value;
- const out=document.getElementById('quoteResult');
-
- if(!service){
-  out.textContent='Please choose a service first.';
-  return;
- }
-
- const text='Hello HADI TECHNOLOGIES, I would like a price quote for '+service+'. Timeline: '+urgency+'. Please share the price and details.';
- const link=document.createElement('a');
- link.style.color='#168cff';
- link.target='_blank';
- link.rel='noopener';
- link.href='https://wa.me/923159548192?text='+encodeURIComponent(text);
- link.textContent='Send price request on WhatsApp';
-
- out.textContent='Your request is ready. ';
- out.appendChild(link);
-}
-
-function sendEnquiry(event){
- event.preventDefault();
-
- const name=document.getElementById('enquiryName').value.trim();
- const email=document.getElementById('enquiryEmail').value.trim();
- const message=document.getElementById('enquiryMessage').value.trim();
-
- const subject=encodeURIComponent('Website enquiry from '+name);
- const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\nMessage:\n'+message);
-
- window.location.href='mailto:aaryanmustafa180@gmail.com?subject='+subject+'&body='+body;
-}
+/* Create a local reference code and prepare an email draft. */
+document.getElementById('order-form').addEventListener('submit',event=>{
+  event.preventDefault();
+  const name=document.getElementById('customer-name').value.trim();
+  const email=document.getElementById('customer-email').value.trim();
+  const service=document.getElementById('service').value;
+  const details=document.getElementById('details').value.trim();
+  const ref='HT-'+Date.now().toString(36).toUpperCase();
+  const subject=encodeURIComponent('New order enquiry - '+ref);
+  const body=encodeURIComponent('Order reference: '+ref+'\nName: '+name+'\nEmail: '+email+'\nService: '+service+'\nProject details: '+details+'\n\nNote: This reference is generated in the browser and is not stored in an online database.');
+  document.getElementById('order-result').textContent='Your reference code is '+ref+'. Your email app will open. Keep this code for your enquiry.';
+  window.location.href='mailto:aaryanmustafa180@gmail.com?subject='+subject+'&body='+body;
+});
 </script>
-
 </body>
 </html>
